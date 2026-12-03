@@ -2,26 +2,26 @@
 <resources>
 
     <!-- Blue Theme Colors -->
-    <color name="yuzu_primary_blue">#154FE2</color>
-    <color name="yuzu_primaryContainer_blue">#DCE1FF</color>
-    <color name="yuzu_onPrimaryContainer_blue">#001551</color>
-    <color name="yuzu_secondary_blue">#595D72</color>
-    <color name="yuzu_secondaryContainer_blue">#DEE1F9</color>
-    <color name="yuzu_onSecondaryContainer_blue">#161B2C</color>
-    <color name="yuzu_tertiary_blue">#75546F</color>
-    <color name="yuzu_tertiaryContainer_blue">#FFD7F5</color>
-    <color name="yuzu_onTertiaryContainer_blue">#2C1229</color>
-    <color name="yuzu_background_blue">#FEFBFF</color>
-    <color name="yuzu_onBackground_blue">#1B1B1F</color>
-    <color name="yuzu_surface_blue">#FEFBFF</color>
-    <color name="yuzu_onSurface_blue">#1B1B1F</color>
-    <color name="yuzu_surfaceVariant_blue">#E2E1EC</color>
-    <color name="yuzu_onSurfaceVariant_blue">#45464F</color>
-    <color name="yuzu_outline_blue">#767680</color>
-    <color name="yuzu_inverseOnSurface_blue">#F2F0F4</color>
-    <color name="yuzu_inverseSurface_blue">#303034</color>
-    <color name="yuzu_inversePrimary_blue">#B7C4FF</color>
-    <color name="yuzu_surfaceTint_blue">#154FE2</color>
+    <color name="yuzu_primary_blue">#5A63A0</color>
+    <color name="yuzu_primaryContainer_blue">#DDE0F5</color>
+    <color name="yuzu_onPrimaryContainer_blue">#151A4A</color>
+    <color name="yuzu_secondary_blue">#2E7D5B</color>
+    <color name="yuzu_secondaryContainer_blue">#C6EBD9</color>
+    <color name="yuzu_onSecondaryContainer_blue">#002114</color>
+    <color name="yuzu_tertiary_blue">#A43424</color>
+    <color name="yuzu_tertiaryContainer_blue">#FFDAD3</color>
+    <color name="yuzu_onTertiaryContainer_blue">#410000</color>
+    <color name="yuzu_background_blue">#F5F2F2</color>
+    <color name="yuzu_onBackground_blue">#27242C</color>
+    <color name="yuzu_surface_blue">#F5F2F2</color>
+    <color name="yuzu_onSurface_blue">#27242C</color>
+    <color name="yuzu_surfaceVariant_blue">#E3E0E8</color>
+    <color name="yuzu_onSurfaceVariant_blue">#49454F</color>
+    <color name="yuzu_outline_blue">#7C7A8C</color>
+    <color name="yuzu_inverseOnSurface_blue">#EDEAEC</color>
+    <color name="yuzu_inverseSurface_blue">#27242C</color>
+    <color name="yuzu_inversePrimary_blue">#B7BEEA</color>
+    <color name="yuzu_surfaceTint_blue">#5A63A0</color>
 
     <!-- Red Theme Colors -->
     <color name="yuzu_primary_red">#E21515</color>
