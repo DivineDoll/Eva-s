@@ -182,12 +182,12 @@ android {
     flavorDimensions.add("version")
     productFlavors {
         create("mainline") {
-            manifestPlaceholders += mapOf("appNameBase" to "Eden")
+            manifestPlaceholders += mapOf("appNameBase" to "Eva’s")
             dimension = "version"
             isDefault = true
             minSdk = 33
 
-            resValue("string", "app_name_suffixed", "Eden")
+            resValue("string", "app_name_suffixed", "Eva’s")
 
             ndk {
                 abiFilters += listOf("arm64-v8a")
@@ -195,10 +195,10 @@ android {
         }
 
         create("genshinSpoof") {
-            manifestPlaceholders += mapOf("appNameBase" to "Eden Optimized")
+            manifestPlaceholders += mapOf("appNameBase" to "Eva’s Optimized")
             dimension = "version"
             minSdk = 35
-            resValue("string", "app_name_suffixed", "Eden Optimized")
+            resValue("string", "app_name_suffixed", "Eva’s Optimized")
             applicationId = "com.miHoYo.Yuanshen"
 
             externalNativeBuild {
@@ -213,10 +213,10 @@ android {
         }
 
         create("legacy") {
-            manifestPlaceholders += mapOf("appNameBase" to "Eden Legacy")
+            manifestPlaceholders += mapOf("appNameBase" to "Eva’s Legacy")
             dimension = "version"
             minSdk = 29
-            resValue("string", "app_name_suffixed", "Eden Legacy")
+            resValue("string", "app_name_suffixed", "Eva’s Legacy")
             applicationId = "org.evas.emu.legacy"
 
             externalNativeBuild {
@@ -237,9 +237,9 @@ android {
         }
 
         create("chromeOS") {
-            manifestPlaceholders += mapOf("appNameBase" to "Eden ChromeOS")
+            manifestPlaceholders += mapOf("appNameBase" to "Eva’s ChromeOS")
             dimension = "version"
-            resValue("string", "app_name_suffixed", "Eden ChromeOS")
+            resValue("string", "app_name_suffixed", "Eva’s ChromeOS")
 
             ndk {
                 abiFilters += listOf("x86_64")
@@ -261,12 +261,12 @@ android {
     }
 
     productFlavors.all {
-        val currentName = manifestPlaceholders["appNameBase"] as? String ?: "Eden"
+        val currentName = manifestPlaceholders["appNameBase"] as? String ?: "Eva’s"
         val suffix = if (isNightly) " Nightly" else ""
 
         // apply nightly suffix I/A
         resValue("string", "app_name_suffixed", "$currentName$suffix")
-        resValue("string", "app_name", "Eden$suffix")
+        resValue("string", "app_name", "Eva’s$suffix")
     }
 
     sourceSets {
