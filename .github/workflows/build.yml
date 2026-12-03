@@ -19,6 +19,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ccache ninja-build cmake glslang-tools
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "cmake;3.31.6"
       - name: Compilar
         env:
           CCACHE: "true"
