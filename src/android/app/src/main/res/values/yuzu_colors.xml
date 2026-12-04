@@ -224,21 +224,21 @@
     <!-- Eden Theme Colors -->
 
     <!-- Synthwave/Vaporwave Primary Colors -->
-    <color name="eden_primary">#FF0080</color> <!-- Neon magenta -->
-    <color name="eden_primary_variant">#E6006B</color> <!-- Darker magenta -->
-    <color name="eden_secondary">#60D1F6</color> <!-- Electric cyan -->
-    <color name="eden_secondary_variant">#00E6E6</color> <!-- Darker cyan -->
+    <color name="eden_primary">#5A63A0</color> <!-- Neon magenta -->
+    <color name="eden_primary_variant">#4A5391</color> <!-- Darker magenta -->
+    <color name="eden_secondary">#2E7D5B</color> <!-- Electric cyan -->
+    <color name="eden_secondary_variant">#256B4C</color> <!-- Darker cyan -->
 
     <!-- Background Colors - White -->
-    <color name="eden_background">#FFFFFF</color> <!-- Pure black background -->
-    <color name="eden_surface">#FFFFFF</color> <!-- Card surface -->
-    <color name="eden_surface_variant">#D3D3D3</color> <!-- Elevated surface -->
+    <color name="eden_background">#F5F2F2</color> <!-- Pure black background -->
+    <color name="eden_surface">#F5F2F2</color> <!-- Card surface -->
+    <color name="eden_surface_variant">#E3E0E8</color> <!-- Elevated surface -->
 
     <!-- Text Colors - High contrast for readability -->
-    <color name="eden_on_background">#000000</color> <!-- Pure black text -->
-    <color name="eden_on_surface">#000000</color> <!-- Pure black text -->
+    <color name="eden_on_background">#27242C</color> <!-- Pure black text -->
+    <color name="eden_on_surface">#27242C</color> <!-- Pure black text -->
     <color name="eden_on_primary">#FFFFFF</color> <!-- White on neon -->
-    <color name="eden_on_secondary">#C0C0C0</color> <!-- Milky White on cyan -->
+    <color name="eden_on_secondary">#FFFFFF</color> <!-- Milky White on cyan -->
 
     <!-- Synthwave Accent Colors -->
     <color name="eden_accent_purple">#9D00FF</color> <!-- Electric purple -->
